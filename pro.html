@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      padding: 20px 40px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      background: #444 url('hero-bg.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto 20px;
+    }
+
+    .hero .btn {
+      background: #2979ff;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 40px 20px;
+      background: white;
+    }
+
+    .about img {
+      width: 250px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-right: 30px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .about-text p {
+      margin-bottom: 15px;
+    }
+
+    .btn-resume {
+      background: #2979ff;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about img {
+        margin: 0 0 20px 0;
+      }
+
+      nav {
+        justify-content: center;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <h1>Online Portfolio</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About Me</a>
+      <a href="#">Services</a>
+      <a href="#">Skill</a>
+      <a href="#">Experience</a>
+      <a href="#">Works</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>SANJAY KUMAR</h2>
+    <p>Hi, I am a Professional Developer and ICT Degree holder. I have five years of experience in IT Sector as an ICT Lecturer, I'd like...</p>
+    <a href="#" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-image">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.45AOKWJcPBA472z9iMM3owHaHa?pid=Api&P=0&h=180" alt="Sanjay Kumar">
+    </div>
+    <div class="about-text">
+      <h3>ABOUT ME</h3>
+      <p>I am a developer blending expertise with industry know-how to guide your next property development.</p>
+      <p>Software Developers use software development languages and tools to write, edit, maintain, and test computer software. This includes web and mobile app development, game creation, and more.</p>
+      <a href="resume.pdf" class="btn-resume" download>Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Sanjay Kumar. All rights reserved.
+  </footer>
+
+</body>
+</html>
